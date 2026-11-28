@@ -30,7 +30,7 @@ jobs:
           SLACK_MAPPING: "${{ vars.GH_ID_2_SLACK_ID_MAPPING }}"
 
       - name: Send Slack Message
-        uses: slackapi/slack-github-action@e28cf165c92ffef168d23c5c9000cffc8a25e117 # v1.24.0
+        uses: slackapi/slack-github-action@0bc3581177d9a0f8d555e07689384b376528e8fa # v4.1.0
         with:
           payload: ${{ steps.generate-payload.outputs.result }}
         env:

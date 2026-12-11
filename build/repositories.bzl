@@ -56,8 +56,8 @@ def kong_github_repositories():
 def protoc_repositories():
     http_archive(
         name = "protoc",
-        url = "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.0/protoc-3.19.0-linux-x86_64.zip",
-        sha256 = "2994b7256f7416b90ad831dbf76a27c0934386deb514587109f39141f2636f37",
+        url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip",
+        sha256 = "afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88",
         build_file_content = """
 filegroup(
     name = "all_srcs",
